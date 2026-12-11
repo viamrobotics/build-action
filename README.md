@@ -24,7 +24,7 @@ Your customers are deploying to different kinds of hardware, and prototyping on 
       publish:
         runs-on: ubuntu-latest
         steps:
-        - uses: actions/checkout@v3
+        - uses: actions/checkout@v7
         - uses: viamrobotics/build-action@v1
           with:
             # note: you can replace this line with 'version: ""' if you want to test the build process without deploying

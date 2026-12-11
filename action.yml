@@ -27,7 +27,7 @@ inputs:
     description: The action will automatically download the Viam CLI. If you pass this, the action will not download the Viam CLI.
 
 runs:
-  using: node20
+  using: node24
   main: 'dist/index.js'
 
 branding:
